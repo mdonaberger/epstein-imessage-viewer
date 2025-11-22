@@ -124,6 +124,10 @@ body {
     color: white;
 }
 
+.message-bubble.sent .message-content a {
+    color: white;
+}
+
 .message-bubble.received {
     align-self: flex-start;
 }
@@ -131,6 +135,10 @@ body {
 .message-bubble.received .message-content {
     background-color: #e5e5ea;
     color: black;
+}
+
+.message-bubble.received .message-content a {
+    color: #DD7164;
 }
 
 .imessage-footer {
